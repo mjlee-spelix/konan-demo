@@ -1,0 +1,18 @@
+{"timestamp":"2026-03-16T04:34:01.082Z","level":"debug","message":"Calling API proxy","data":{"url":"/api/legacy/sap-sync","body":{"email_address":"mjlee@spelix.com"}}}
+{"timestamp":"2026-03-16T04:34:01.078Z","level":"info","message":"Starting SAP sync","data":{"email":"mjlee@spelix.com"}}
+{"timestamp":"2026-03-16T04:34:07.314Z","level":"info","message":"SAP sync completed successfully","data":{"status":"success"}}
+{"timestamp":"2026-03-16T05:57:49.824Z","level":"info","message":"Starting SAP sync","data":{"email":"mjlee@spelix.com"}}
+{"timestamp":"2026-03-16T05:57:49.826Z","level":"debug","message":"Calling API proxy","data":{"url":"/api/legacy/sap-sync","body":{"email_address":"mjlee@spelix.com"}}}
+{"timestamp":"2026-03-16T05:57:54.684Z","level":"info","message":"SAP sync completed successfully","data":{"status":"success"}}
+{"timestamp":"2026-03-16T10:33:56.687Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-16T10:33:56.690Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-16T10:33:56.721Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-16T10:33:56.722Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-16T10:33:56.736Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-16T10:33:56.737Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-16T10:34:55.324Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-16T10:34:55.326Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-16T10:34:55.349Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-16T10:34:55.352Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-16T10:34:55.350Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-16T10:34:55.351Z","level":"error","message":"Load error","data":{}}

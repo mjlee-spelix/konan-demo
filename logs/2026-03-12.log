@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-12T09:07:42.428Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-12T09:07:42.475Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-12T09:07:42.426Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-12T09:07:42.475Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-12T09:07:42.476Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-12T09:07:42.476Z","level":"info","message":"Approvals loaded","data":{"count":2}}

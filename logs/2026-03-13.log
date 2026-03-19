@@ -1,0 +1,54 @@
+{"timestamp":"2026-03-13T04:18:29.611Z","level":"info","message":"Starting SAP sync","data":{"email":"mjlee@spelix.com"}}
+{"timestamp":"2026-03-13T04:18:29.613Z","level":"debug","message":"Calling API proxy","data":{"url":"/api/legacy/sap-sync","body":{"email_address":"mjlee@spelix.com"}}}
+{"timestamp":"2026-03-13T04:18:35.621Z","level":"info","message":"SAP sync completed successfully","data":{"status":"success"}}
+{"timestamp":"2026-03-13T04:20:41.448Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T04:20:41.452Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T04:20:41.486Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T04:20:41.487Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T04:20:41.510Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T04:20:41.512Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T04:20:55.849Z","level":"info","message":"Searching persons","data":{"firstName":"John","lastName":"Doe"}}
+{"timestamp":"2026-03-13T04:20:57.100Z","level":"info","message":"Search completed","data":{"count":7}}
+{"timestamp":"2026-03-13T04:21:38.194Z","level":"info","message":"Calling AI approval writing API","data":{"title":"비용 처리 요청","content":"3월 3일 접대비 처리 요청"}}
+{"timestamp":"2026-03-13T04:21:40.614Z","level":"info","message":"AI approval generated successfully"}
+{"timestamp":"2026-03-13T04:21:53.530Z","level":"info","message":"Calling AI approval writing API","data":{"title":"비용 처리 요청","content":"3월 3일 접대비 처리 요청"}}
+{"timestamp":"2026-03-13T04:21:57.445Z","level":"info","message":"AI approval generated successfully"}
+{"timestamp":"2026-03-13T04:51:36.960Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T04:51:36.963Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T04:51:36.986Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T04:51:36.988Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T04:51:36.989Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T04:51:36.990Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T04:52:52.332Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T04:52:52.336Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T04:52:52.359Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T04:52:52.359Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T04:52:52.366Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T04:52:52.367Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T05:15:43.554Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T05:15:43.556Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T05:15:43.580Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T05:15:43.581Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T05:15:43.587Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T05:15:43.587Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T05:15:47.718Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T05:15:47.726Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T05:15:47.758Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T05:15:47.759Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T05:15:47.770Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T05:15:47.771Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T05:17:15.995Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T05:17:16.004Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T05:17:16.045Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T05:17:16.046Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T05:17:16.056Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T05:17:16.057Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T05:18:11.533Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T05:18:11.536Z","level":"info","message":"Loading approvals"}
+{"timestamp":"2026-03-13T05:18:11.558Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T05:18:11.558Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T05:18:11.570Z","level":"error","message":"Load error","data":{}}
+{"timestamp":"2026-03-13T05:18:11.570Z","level":"info","message":"Approvals loaded","data":{"count":2}}
+{"timestamp":"2026-03-13T07:41:14.470Z","level":"info","message":"Starting SAP sync","data":{"email":"mjlee@spelix.com"}}
+{"timestamp":"2026-03-13T07:41:14.475Z","level":"debug","message":"Calling API proxy","data":{"url":"/api/legacy/sap-sync","body":{"email_address":"mjlee@spelix.com"}}}
+{"timestamp":"2026-03-13T07:41:20.049Z","level":"info","message":"SAP sync completed successfully","data":{"status":"success"}}

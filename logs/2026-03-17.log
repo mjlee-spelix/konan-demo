@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-17T03:54:45.196Z","level":"debug","message":"Calling API proxy","data":{"url":"/api/legacy/sap-sync","body":{"email_address":"mjlee@spelix.com"}}}
+{"timestamp":"2026-03-17T03:54:45.195Z","level":"info","message":"Starting SAP sync","data":{"email":"mjlee@spelix.com"}}
+{"timestamp":"2026-03-17T03:54:51.022Z","level":"info","message":"SAP sync completed successfully","data":{"status":"success"}}
+{"timestamp":"2026-03-17T04:25:06.394Z","level":"info","message":"Starting SAP sync","data":{"email":"mjlee@spelix.com"}}
+{"timestamp":"2026-03-17T04:25:06.396Z","level":"debug","message":"Calling API proxy","data":{"url":"/api/legacy/sap-sync","body":{"email_address":"mjlee@spelix.com"}}}
+{"timestamp":"2026-03-17T04:25:10.613Z","level":"info","message":"SAP sync completed successfully","data":{"status":"success"}}
